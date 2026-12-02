@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Devini Yashodara</h1>
 
-<h3 align="center">ICT Undergraduate | Aspiring Software & Network Engineer</h3>
+<h3 align="center">ICT Undergraduate | Aspiring Software Engineer</h3>
 
 <p align="center">
   Passionate about technology, software development,
